@@ -1,0 +1,21 @@
+meta-iot
+========
+
+Yocto layer that adds the IoT temperature client to the image.
+
+Recipes
+-------
+recipes-iot/iot-client/iot-client_1.0.bb
+    Builds the C++ client (files/*.cpp, *.hpp) and installs it as /usr/bin/client.
+
+Dependencies
+------------
+URI: git://git.yoctoproject.org/poky   (openembedded-core, meta-poky)
+Layer series: kirkstone
+
+Adding the layer
+----------------
+    cd poky && source oe-init-build-env
+    bitbake-layers add-layer /path/to/meta-iot
+    echo 'IMAGE_INSTALL:append = " iot-client"' >> conf/local.conf
+    bitbake core-image-minimal
