@@ -13,6 +13,12 @@ An embedded IoT system built for the Embedded Linux diploma (Edges for Training)
 
 They talk over **TCP or UDP** sockets, wrapped in object-oriented C++ classes.
 
+![Demo: the Qt server's LED turns red when the temperature passes the threshold, then the History tab](docs/demo.gif)
+
+*Demo (2× speed): Real Time tab with the LED switching from green to red as the temperature crosses the threshold,
+then the History chart. Recorded with the first version of the client, which sent random temperatures (right-hand
+terminal); the current client asks the user for each value.*
+
 ## ⚙️ How it works
 
 ```
