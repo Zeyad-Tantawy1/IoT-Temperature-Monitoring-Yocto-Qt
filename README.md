@@ -114,4 +114,4 @@ C++17 · POSIX sockets (TCP/UDP) · Qt 6 (Widgets, Network, Charts) · CMake · 
 ---
 
 Built by **Zeyad Tantawy** ·
-[LinkedIn](https://www.linkedin.com/in/zeyad-tantawy-6a5859314/) · [GitHub](https://github.com/Zeyad-Tantawy1)
+[LinkedIn](https://www.linkedin.com/in/zeyad-tantawy/) · [GitHub](https://github.com/Zeyad-Tantawy1)
